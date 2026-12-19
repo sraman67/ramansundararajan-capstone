@@ -1,0 +1,144 @@
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:09.573971+00:00", "event": "llm_success", "question": "What is retrieval-augmented generation in one sentence?", "attempt": 1, "duration_seconds": 2.46}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:12.259064+00:00", "event": "llm_success", "question": "Name three real-world uses of vector databases.", "attempt": 1, "duration_seconds": 5.04}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:16.066437+00:00", "event": "llm_success", "question": "Why might an LLM produce confident but incorrect answers?", "attempt": 1, "duration_seconds": 8.85}
+{"timestamp": "2026-12-04T12:43:16.078820+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:22.483977+00:00", "event": "llm_success", "question": "Explain async and await in plain language.", "attempt": 1, "duration_seconds": 6.4}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:23.275732+00:00", "event": "llm_success", "question": "What is the difference between a chatbot and an agent?", "attempt": 1, "duration_seconds": 7.19}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:24.940491+00:00", "event": "llm_success", "question": "What is a Pydantic BaseModel and when would you use one?", "attempt": 1, "duration_seconds": 8.85}
+{"timestamp": "2026-12-04T12:43:24.940491+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:26.489307+00:00", "event": "llm_success", "question": "Give a one-line definition of an embedding.", "attempt": 1, "duration_seconds": 1.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:28.689191+00:00", "event": "llm_success", "question": "List three common chunking strategies for documents.", "attempt": 1, "duration_seconds": 3.74}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:30.705096+00:00", "event": "llm_success", "question": "Why do we use exponential backoff for retries?", "attempt": 1, "duration_seconds": 5.77}
+{"timestamp": "2026-12-04T12:43:30.728456+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:32.315608+00:00", "event": "llm_success", "question": "Explain what asyncio.gather does in one sentence.", "attempt": 1, "duration_seconds": 1.58}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:34.650413+00:00", "event": "llm_success", "question": "What is the role of a system prompt?", "attempt": 1, "duration_seconds": 3.92}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:37.933817+00:00", "event": "llm_success", "question": "When would you choose fine-tuning over RAG?", "attempt": 1, "duration_seconds": 7.2}
+{"timestamp": "2026-12-04T12:43:37.949573+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:41.428576+00:00", "event": "llm_success", "question": "Name two trade-offs of long-context prompting.", "attempt": 1, "duration_seconds": 3.48}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:42.206124+00:00", "event": "llm_success", "question": "What is the purpose of a .env file?", "attempt": 1, "duration_seconds": 4.25}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:44.653066+00:00", "event": "llm_success", "question": "Why is structured logging useful for AI systems?", "attempt": 1, "duration_seconds": 6.7}
+{"timestamp": "2026-12-04T12:43:44.672882+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:46.847550+00:00", "event": "llm_success", "question": "Give one example of when NOT to use an LLM.", "attempt": 1, "duration_seconds": 2.17}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:48.576358+00:00", "event": "llm_success", "question": "What does temperature do in an LLM call?", "attempt": 1, "duration_seconds": 3.9}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:49.555050+00:00", "event": "llm_success", "question": "What is the role of a retriever in a RAG pipeline?", "attempt": 1, "duration_seconds": 4.88}
+{"timestamp": "2026-12-04T12:43:49.573168+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:56.241621+00:00", "event": "llm_success", "question": "What is the difference between batching and streaming?", "attempt": 1, "duration_seconds": 6.66}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "llm_success", "question": "What is the difference between sync and async I/O?", "attempt": 1, "duration_seconds": 8.87}
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "database_saved", "records": 2}
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "pipeline_completed", "total_questions": 20}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:35.872050+00:00", "event": "llm_success", "question": "What is retrieval-augmented generation in one sentence?", "attempt": 1, "duration_seconds": 2.7}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:38.631187+00:00", "event": "llm_success", "question": "Name three real-world uses of vector databases.", "attempt": 1, "duration_seconds": 5.25}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:39.882504+00:00", "event": "llm_success", "question": "Why might an LLM produce confident but incorrect answers?", "attempt": 1, "duration_seconds": 6.49}
+{"timestamp": "2026-12-05T07:24:39.977859+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:45.252888+00:00", "event": "llm_success", "question": "What is the difference between a chatbot and an agent?", "attempt": 1, "duration_seconds": 5.26}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:45.383968+00:00", "event": "llm_success", "question": "Explain async and await in plain language.", "attempt": 1, "duration_seconds": 5.39}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:46.899857+00:00", "event": "llm_success", "question": "What is a Pydantic BaseModel and when would you use one?", "attempt": 1, "duration_seconds": 6.92}
+{"timestamp": "2026-12-05T07:24:46.977070+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:48.466036+00:00", "event": "llm_success", "question": "Give a one-line definition of an embedding.", "attempt": 1, "duration_seconds": 1.47}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:50.584130+00:00", "event": "llm_success", "question": "List three common chunking strategies for documents.", "attempt": 1, "duration_seconds": 3.6}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:52.469022+00:00", "event": "llm_success", "question": "Why do we use exponential backoff for retries?", "attempt": 1, "duration_seconds": 5.48}
+{"timestamp": "2026-12-05T07:24:52.531887+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:54.221170+00:00", "event": "llm_success", "question": "Explain what asyncio.gather does in one sentence.", "attempt": 1, "duration_seconds": 1.67}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:56.036823+00:00", "event": "llm_success", "question": "What is the role of a system prompt?", "attempt": 1, "duration_seconds": 3.49}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:24:57.865268+00:00", "event": "llm_success", "question": "When would you choose fine-tuning over RAG?", "attempt": 1, "duration_seconds": 5.33}
+{"timestamp": "2026-12-05T07:24:57.935478+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:01.365641+00:00", "event": "llm_success", "question": "Name two trade-offs of long-context prompting.", "attempt": 1, "duration_seconds": 3.41}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:01.703400+00:00", "event": "llm_success", "question": "What is the purpose of a .env file?", "attempt": 1, "duration_seconds": 3.76}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:03.787038+00:00", "event": "llm_success", "question": "Why is structured logging useful for AI systems?", "attempt": 1, "duration_seconds": 5.84}
+{"timestamp": "2026-12-05T07:25:03.852680+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:05.921278+00:00", "event": "llm_success", "question": "Give one example of when NOT to use an LLM.", "attempt": 1, "duration_seconds": 2.07}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:08.046279+00:00", "event": "llm_success", "question": "What does temperature do in an LLM call?", "attempt": 1, "duration_seconds": 4.17}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:08.594813+00:00", "event": "llm_success", "question": "What is the role of a retriever in a RAG pipeline?", "attempt": 1, "duration_seconds": 4.74}
+{"timestamp": "2026-12-05T07:25:08.670815+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:13.424053+00:00", "event": "llm_success", "question": "What is the difference between batching and streaming?", "attempt": 1, "duration_seconds": 4.74}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T07:25:15.674505+00:00", "event": "llm_success", "question": "What is the difference between sync and async I/O?", "attempt": 1, "duration_seconds": 7.0}
+{"timestamp": "2026-12-05T07:25:15.698646+00:00", "event": "database_saved", "records": 2}
+{"timestamp": "2026-12-05T07:25:15.700684+00:00", "event": "pipeline_completed", "total_questions": 20}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:58:59.809297+00:00", "event": "llm_success", "question": "What is retrieval-augmented generation in one sentence?", "attempt": 1, "duration_seconds": 1.58}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:01.673981+00:00", "event": "llm_success", "question": "Name three real-world uses of vector databases.", "attempt": 1, "duration_seconds": 3.38}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:03.879764+00:00", "event": "llm_success", "question": "Why might an LLM produce confident but incorrect answers?", "attempt": 1, "duration_seconds": 5.59}
+{"timestamp": "2026-12-05T13:59:03.885207+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:08.366044+00:00", "event": "llm_success", "question": "Explain async and await in plain language.", "attempt": 1, "duration_seconds": 4.48}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:08.630833+00:00", "event": "llm_success", "question": "What is the difference between a chatbot and an agent?", "attempt": 1, "duration_seconds": 4.74}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:10.713525+00:00", "event": "llm_success", "question": "What is a Pydantic BaseModel and when would you use one?", "attempt": 1, "duration_seconds": 6.83}
+{"timestamp": "2026-12-05T13:59:10.716980+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:11.787787+00:00", "event": "llm_success", "question": "Give a one-line definition of an embedding.", "attempt": 1, "duration_seconds": 1.07}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:14.334402+00:00", "event": "llm_success", "question": "List three common chunking strategies for documents.", "attempt": 1, "duration_seconds": 3.62}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:15.790074+00:00", "event": "llm_success", "question": "Why do we use exponential backoff for retries?", "attempt": 1, "duration_seconds": 5.07}
+{"timestamp": "2026-12-05T13:59:15.793546+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:16.969740+00:00", "event": "llm_success", "question": "Explain what asyncio.gather does in one sentence.", "attempt": 1, "duration_seconds": 1.17}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:18.919138+00:00", "event": "llm_success", "question": "What is the role of a system prompt?", "attempt": 1, "duration_seconds": 3.12}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:21.417393+00:00", "event": "llm_success", "question": "When would you choose fine-tuning over RAG?", "attempt": 1, "duration_seconds": 5.62}
+{"timestamp": "2026-12-05T13:59:21.420410+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:23.798865+00:00", "event": "llm_success", "question": "Name two trade-offs of long-context prompting.", "attempt": 1, "duration_seconds": 2.38}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:24.640943+00:00", "event": "llm_success", "question": "What is the purpose of a .env file?", "attempt": 1, "duration_seconds": 3.22}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:27.284525+00:00", "event": "llm_success", "question": "Why is structured logging useful for AI systems?", "attempt": 1, "duration_seconds": 5.86}
+{"timestamp": "2026-12-05T13:59:27.287436+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:29.191981+00:00", "event": "llm_success", "question": "Give one example of when NOT to use an LLM.", "attempt": 1, "duration_seconds": 1.9}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:30.232806+00:00", "event": "llm_success", "question": "What does temperature do in an LLM call?", "attempt": 1, "duration_seconds": 2.94}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:30.844958+00:00", "event": "llm_success", "question": "What is the role of a retriever in a RAG pipeline?", "attempt": 1, "duration_seconds": 3.56}
+{"timestamp": "2026-12-05T13:59:30.847493+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:36.363897+00:00", "event": "llm_success", "question": "What is the difference between sync and async I/O?", "attempt": 1, "duration_seconds": 5.52}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-05T13:59:39.507556+00:00", "event": "llm_success", "question": "What is the difference between batching and streaming?", "attempt": 1, "duration_seconds": 8.66}
+{"timestamp": "2026-12-05T13:59:39.510547+00:00", "event": "database_saved", "records": 2}
+{"timestamp": "2026-12-05T13:59:39.510640+00:00", "event": "pipeline_completed", "total_questions": 20}

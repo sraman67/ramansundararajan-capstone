@@ -1,0 +1,141 @@
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:09.573971+00:00", "event": "llm_success", "question": "What is retrieval-augmented generation in one sentence?", "attempt": 1, "duration_seconds": 2.46}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:12.259064+00:00", "event": "llm_success", "question": "Name three real-world uses of vector databases.", "attempt": 1, "duration_seconds": 5.04}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:16.066437+00:00", "event": "llm_success", "question": "Why might an LLM produce confident but incorrect answers?", "attempt": 1, "duration_seconds": 8.85}
+{"timestamp": "2026-12-04T12:43:16.078820+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:22.483977+00:00", "event": "llm_success", "question": "Explain async and await in plain language.", "attempt": 1, "duration_seconds": 6.4}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:23.275732+00:00", "event": "llm_success", "question": "What is the difference between a chatbot and an agent?", "attempt": 1, "duration_seconds": 7.19}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:24.940491+00:00", "event": "llm_success", "question": "What is a Pydantic BaseModel and when would you use one?", "attempt": 1, "duration_seconds": 8.85}
+{"timestamp": "2026-12-04T12:43:24.940491+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:26.489307+00:00", "event": "llm_success", "question": "Give a one-line definition of an embedding.", "attempt": 1, "duration_seconds": 1.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:28.689191+00:00", "event": "llm_success", "question": "List three common chunking strategies for documents.", "attempt": 1, "duration_seconds": 3.74}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:30.705096+00:00", "event": "llm_success", "question": "Why do we use exponential backoff for retries?", "attempt": 1, "duration_seconds": 5.77}
+{"timestamp": "2026-12-04T12:43:30.728456+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:32.315608+00:00", "event": "llm_success", "question": "Explain what asyncio.gather does in one sentence.", "attempt": 1, "duration_seconds": 1.58}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:34.650413+00:00", "event": "llm_success", "question": "What is the role of a system prompt?", "attempt": 1, "duration_seconds": 3.92}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:37.933817+00:00", "event": "llm_success", "question": "When would you choose fine-tuning over RAG?", "attempt": 1, "duration_seconds": 7.2}
+{"timestamp": "2026-12-04T12:43:37.949573+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:41.428576+00:00", "event": "llm_success", "question": "Name two trade-offs of long-context prompting.", "attempt": 1, "duration_seconds": 3.48}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:42.206124+00:00", "event": "llm_success", "question": "What is the purpose of a .env file?", "attempt": 1, "duration_seconds": 4.25}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:44.653066+00:00", "event": "llm_success", "question": "Why is structured logging useful for AI systems?", "attempt": 1, "duration_seconds": 6.7}
+{"timestamp": "2026-12-04T12:43:44.672882+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:46.847550+00:00", "event": "llm_success", "question": "Give one example of when NOT to use an LLM.", "attempt": 1, "duration_seconds": 2.17}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:48.576358+00:00", "event": "llm_success", "question": "What does temperature do in an LLM call?", "attempt": 1, "duration_seconds": 3.9}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:49.555050+00:00", "event": "llm_success", "question": "What is the role of a retriever in a RAG pipeline?", "attempt": 1, "duration_seconds": 4.88}
+{"timestamp": "2026-12-04T12:43:49.573168+00:00", "event": "database_saved", "records": 3}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:56.241621+00:00", "event": "llm_success", "question": "What is the difference between batching and streaming?", "attempt": 1, "duration_seconds": 6.66}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "llm_success", "question": "What is the difference between sync and async I/O?", "attempt": 1, "duration_seconds": 8.87}
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "database_saved", "records": 2}
+{"timestamp": "2026-12-04T12:43:58.447338+00:00", "event": "pipeline_completed", "total_questions": 20}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+an error occurred during closing of asynchronous generator <async_generator object HTTP11ConnectionByteStream.__aiter__ at 0x0000015CC69F69B0>
+asyncgen: <async_generator object HTTP11ConnectionByteStream.__aiter__ at 0x0000015CC69F69B0>
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\site-packages\uvicorn\_compat.py", line 30, in asyncio_run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+an error occurred during closing of asynchronous generator <async_generator object PoolByteStream.__aiter__ at 0x0000015CC6ABAF20>
+asyncgen: <async_generator object PoolByteStream.__aiter__ at 0x0000015CC6ABAF20>
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\site-packages\httpcore2\_async\connection_pool.py", line 427, in __aiter__
+    yield chunk
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\site-packages\httpcore2\_async\connection_pool.py", line 425, in __aiter__
+    async with safe_async_iterate(self._stream) as iterator:
+  File "c:\Users\Lenovo\anaconda3\envs\agentvenv\Lib\contextlib.py", line 386, in __aexit__
+    await self.thing.aclose()
+RuntimeError: aclose(): asynchronous generator is already running
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:51:47.880530+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.29}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:51:59.948210+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.05}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:52:25.772737+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.77}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:52:43.100054+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 4.84}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:54:05.429127+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 2.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:54:55.786394+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.56}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:56:15.233633+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 2.44}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:56:50.607721+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 2.14}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:58:06.546838+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 4.07}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T14:58:50.544371+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 3.34}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:03:45.018591+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 7.86}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:07:16.770437+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 3.83}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:07:56.971282+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 9.17}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:09:36.452938+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.09}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:09:45.184874+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.18}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:09:51.828223+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:10:15.000290+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.13}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:10:24.263759+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.16}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:12:19.360739+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:13:09.758477+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 5.04}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:32:38.139592+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 2.14}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:33:16.314956+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 1.18}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:33:42.342217+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 3.54}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:40:13.782936+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 4.06}
+HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-06T15:40:52.828377+00:00", "event": "llm_success", "model": "gpt-4o-mini", "attempt": 1, "duration_seconds": 4.48}
