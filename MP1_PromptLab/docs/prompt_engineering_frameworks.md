@@ -78,3 +78,49 @@ Prompt chaining is a technique that divides a complex task into a sequence of sm
 - Improves control over style and output format
 - Allows errors to be identified before later stages continue
 - Makes prompts easier to reuse and maintain
+
+## Graph Prompting
+
+Graph prompting asks an AI to represent a problem as a graph of connected elements rather than a linear sequence of ideas. It is useful for modeling relationships, dependencies, workflows, and knowledge structures.
+
+A graph contains:
+
+- **Nodes:** Entities, concepts, tasks, or events.
+- **Edges:** Relationships or dependencies between nodes.
+- **Attributes:** Optional labels or properties associated with nodes and edges.
+
+### Example
+
+**Prompt:** Represent a software deployment process as a directed graph.
+
+Use nodes for **Code Commit**, **Automated Tests**, **Build**, **Approval**, and **Deployment**. Use edges to show the required order and indicate which node fails if a step is unsuccessful.
+
+**Response format:**
+
+```text
+Code Commit -> Automated Tests -> Build -> Approval -> Deployment
+```
+
+Graph prompting is especially useful for architecture diagrams, dependency analysis, decision paths, system design, and retrieval tasks that involve linked data.
+
+## ReAct Prompting
+
+**ReAct** means **Reasoning and Acting**. It is a prompting pattern for tasks where an AI needs to gather information or use tools as it works. The AI alternates between deciding what to do, taking an action, and using the resulting observation to choose the next step.
+
+### ReAct Cycle
+
+1. **Reason:** Briefly identify what information or action is needed next.
+2. **Act:** Use an available tool, such as a search, API, or calculator.
+3. **Observe:** Inspect the tool's result.
+4. **Repeat or answer:** Continue if more steps are needed; otherwise, respond with the result.
+
+### Example
+
+**Task:** Check the current weather for the user's city and recommend suitable clothing.
+
+- **Reason:** I need the current conditions for the specified city.
+- **Act:** Query a weather service for that city.
+- **Observe:** The service reports cold temperatures and rain.
+- **Answer:** Recommend warm, waterproof clothing based on those conditions.
+
+ReAct is useful for tool-using agents, research, troubleshooting, and other tasks that depend on current or external information. Tool actions should be limited to what the task requires, and the final answer should be based on observed results rather than assumptions.
