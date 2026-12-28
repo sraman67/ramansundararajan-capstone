@@ -10,3 +10,6 @@ venv/
 *.key
 # OS
 .DS_Store
+
+# Local hidden directories under week6
+/week6/**/.[!.]*/
